@@ -8,4 +8,4 @@ The source code, documentation and issue tracker are at [github.com/firatsivrika
 
 ## Support
 
-tickr is free. If it's useful to you, you can [sponsor its development](https://github.com/sponsors/firatsivrikaya).
+tickr is free. If it's useful to you, you can [sponsor its development](https://github.com/sponsors/firatsivrikaya) on GitHub, or [buy me a coffee](https://buymeacoffee.com/firatsivrikaya) without an account.
